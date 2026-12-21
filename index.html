@@ -192,45 +192,25 @@
     margin-top: 22px;
   }
 
-  /* CONTACT FINAL — тёмный финальный блок */
+  /* CONTACT FINAL — светлая карточка как .highlight */
   .contact-final{
-    position: relative;
-    margin-top: 64px;
-    background: var(--ink);
-    color: #F5EFE7;
+    margin: 36px 0;
+    background: var(--card);
     border-radius: 22px;
-    padding: 48px 44px 44px;
-    overflow: hidden;
+    padding: 32px 36px;
   }
-  .contact-final::before{
-    content: "";
-    position: absolute;
-    top: -20%;
-    right: -35%;
-    width: 70%;
-    height: 140%;
-    background: radial-gradient(ellipse at center,
-      rgba(216, 154, 122, .28) 0%,
-      rgba(184, 92, 56, .14) 35%,
-      rgba(184, 92, 56, 0) 70%);
-    filter: blur(20px);
-    pointer-events: none;
-    z-index: 0;
-  }
-  .contact-final > *{ position: relative; z-index: 1; }
   .contact-final__title{
     font-family: Georgia, 'Times New Roman', serif;
-    font-size: clamp(28px, 2.8vw, 36px);
-    color: #F5EFE7;
-    line-height: 1.15;
+    font-size: 24px;
+    color: var(--ink);
+    line-height: 1.2;
     margin-bottom: 12px;
-    letter-spacing: -.01em;
   }
   .contact-final__sub{
     font-size: 15px;
-    color: rgba(245,239,231,.7);
+    color: var(--ink-soft);
     line-height: 1.55;
-    margin: 0 0 28px;
+    margin: 0 0 24px;
     max-width: 44ch;
   }
   .contact-final__cta{
@@ -243,19 +223,9 @@
     padding: 16px 24px;
     font-size: 15px;
   }
-  .contact-final__cta .btn.ghost{
-    background: rgba(245,239,231,.06);
-    color: #F5EFE7;
-    box-shadow: none;
-    border: 1px solid rgba(245,239,231,.14);
-  }
-  .contact-final__cta .btn.ghost:hover{
-    background: rgba(245,239,231,.1);
-    box-shadow: none;
-  }
   .contact-final__note{
-    margin-top: 28px;
-    font-size: 13px; color: rgba(245,239,231,.5);
+    margin-top: 24px;
+    font-size: 13px; color: var(--ink-soft); opacity: .7;
   }
 
   /* CLOSING CARD (legacy, unused) */
@@ -349,8 +319,8 @@
     .fig .fv{ font-size: 22px; }
     .docs-cta__btn{ width: 100%; justify-content: center; }
     .sig{ margin-top: 36px; padding-top: 26px; font-size: 19px; }
-    .contact-final{ margin-top: 44px; padding: 32px 24px 28px; border-radius: 18px; }
-    .contact-final__title{ font-size: 26px; }
+    .contact-final{ margin: 28px 0; padding: 24px 22px 26px; border-radius: 18px; }
+    .contact-final__title{ font-size: 21px; }
     .contact-final__sub{ font-size: 14.5px; margin-bottom: 22px; }
     .contact-final__cta{ max-width: none; }
     .contact-final__cta .btn{ padding: 14px 18px; font-size: 14.5px; }
